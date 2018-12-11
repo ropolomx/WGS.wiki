@@ -1,0 +1,1 @@
+In the case of _E. coli_ serotype identification is very important. We can use the program `abricate` to do this.
