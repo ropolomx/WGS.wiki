@@ -1,1 +1,1 @@
-The program Trimmomatic wil be applied to trimming reads.
+The program Trimmomatic will be applied to trimming reads.
