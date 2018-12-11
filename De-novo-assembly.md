@@ -1,0 +1,1 @@
+After trimming, sequences will be assembled _de novo_.
