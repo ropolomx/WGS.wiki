@@ -1,0 +1,1 @@
+We will be using `snakemake`, which is a reproducible workflow management system, to bring all the steps together.
