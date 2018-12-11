@@ -1,4 +1,7 @@
 * [[Home]]
 * [[Quick introduction to Linux]]
-* [[Quality assessment]]
-* [[Trimming]]
+* Data pre-processing:
+ * [[Quality assessment]]
+ * [[Trimming]]
+* [[De novo assembly]]
+* [[Genome annotation]]
